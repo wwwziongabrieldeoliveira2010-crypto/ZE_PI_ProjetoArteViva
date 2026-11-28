@@ -3,8 +3,8 @@
     ViewData["Title"] = "Cadastro";
 }
 
-<div class="row justify-content-center">
-  <div class="col-md-6">
+<div class="display-flex row justify-content-center min-height-100vh">
+  <div class="col-md-6 cadastro-card">
     <h1 class="h3 mb-4">Criar conta</h1>
 
     <form asp-controller="Usuarios" asp-action="Cadastro" method="post">
@@ -12,22 +12,19 @@
 
         <div class="mb-3">
             <label asp-for="Nome" class="form-label">Nome</label>
-        <div class="input-group">
-            <span class="input-group-text"><i class="bx bx-user"></i></span>
-        <input asp-for="Nome" class="form-control" />
-        </div>
+            <input asp-for="Nome" class="form-control input-nome campo-cadastro" />
             <span asp-validation-for="Nome" class="text-danger"></span>
         </div>
 
         <div class="mb-3">
             <label asp-for="Email" class="form-label">E-mail</label>
-            <input asp-for="Email" class="form-control" />
+            <input asp-for="Email" class="form-control campo-cadastro" />
             <span asp-validation-for="Email" class="text-danger"></span>
         </div>
 
         <div class="mb-3">
             <label asp-for="CidadeId" class="form-label">Cidade</label>
-            <select asp-for="CidadeId" asp-items="(SelectList)ViewBag.Cidades" class="form-select">
+            <select asp-for="CidadeId" asp-items="(SelectList)ViewBag.Cidades" class="form-select campo-cadastro">
                 <option value="0">Selecione...</option>
             </select>
             <span asp-validation-for="CidadeId" class="text-danger"></span>
@@ -35,16 +32,13 @@
 
         <div class="mb-3">
             <label asp-for="Senha" class="form-label">Senha</label>
-            <div class="input-group">
-                <span class="input-group-text"><i class="bx bxs-lock-alt"></i></span>
-                <input asp-for="Senha" type="password" class="form-control" />
-            </div>
+            <input asp-for="Senha" type="password" class="form-control campo-cadastro btn-cadastro" />
             <span asp-validation-for="Senha" class="text-danger"></span>
         </div>
 
         <div class="mb-3">
             <label asp-for="ConfirmarSenha" class="form-label">Confirmar senha</label>
-            <input asp-for="ConfirmarSenha" class="form-control" />
+            <input asp-for="ConfirmarSenha" class="form-control campo-cadastro btn-cadastro" />
             <span asp-validation-for="ConfirmarSenha" class="text-danger"></span>
         </div>
 
