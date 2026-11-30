@@ -264,6 +264,11 @@ body {
     border-color: #0b47cae8;
     color:#eff8edc2;
 }
-.btn-Cadastre{
+.btn-bscr{
+
+    background-color: #1e5bccc9;
     border-radius: 2rem;
+    border-color: #0b47cae8;
+    color:#eff8edc2;
+    padding: 7px;
 }
