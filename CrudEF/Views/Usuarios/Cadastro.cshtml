@@ -11,14 +11,15 @@
         <div asp-validation-summary="ModelOnly" class="text-danger"></div>
 
         <div class="mb-3">
-            <label asp-for="Nome" class="form-label">Nome</label>
-            <input asp-for="Nome" class="form-control input-nome campo-cadastro" />
+            <label asp-for="Nome" class="form-label btn-cadastro">Nome</label>
+            <input asp-for="Nome" class="form-control input-nome campo-cadastro btn-cadastro "/>
+            
             <span asp-validation-for="Nome" class="text-danger"></span>
         </div>
 
         <div class="mb-3">
-            <label asp-for="Email" class="form-label">E-mail</label>
-            <input asp-for="Email" class="form-control campo-cadastro" />
+            <label asp-for="Email" class="form-label btn-cadastro">E-mail</label>
+            <input asp-for="Email" class="form-control campo-cadastro btn-cadastro" />
             <span asp-validation-for="Email" class="text-danger"></span>
         </div>
 
@@ -31,13 +32,13 @@
         </div>
 
         <div class="mb-3">
-            <label asp-for="Senha" class="form-label">Senha</label>
+            <label asp-for="Senha" class="form-label btn-cadastro">Senha</label>
             <input asp-for="Senha" type="password" class="form-control campo-cadastro btn-cadastro" />
             <span asp-validation-for="Senha" class="text-danger"></span>
         </div>
 
         <div class="mb-3">
-            <label asp-for="ConfirmarSenha" class="form-label">Confirmar senha</label>
+            <label asp-for="ConfirmarSenha" class="form-label btn-cadastro">Confirmar senha</label>
             <input asp-for="ConfirmarSenha" class="form-control campo-cadastro btn-cadastro" />
             <span asp-validation-for="ConfirmarSenha" class="text-danger"></span>
         </div>

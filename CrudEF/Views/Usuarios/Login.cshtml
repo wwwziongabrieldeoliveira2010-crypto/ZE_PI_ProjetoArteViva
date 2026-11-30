@@ -3,8 +3,8 @@
     ViewData["Title"] = "Entrar";
 }
 
-<div class="row justify-content-center">
-  <div class="col-md-6">
+<div class="display-flex row justify-content-center min-height-100vh">
+  <div class="col-md-6 cadastro-card">
     <h1 class="h3 mb-4">Entrar</h1>
 
     <form asp-controller="Usuarios" asp-action="Login" method="post">
@@ -12,14 +12,14 @@
         <div asp-validation-summary="ModelOnly" class="text-danger"></div>
 
         <div class="mb-3">
-            <label asp-for="Email" class="form-label">E-mail</label>
-            <input asp-for="Email" class="form-control" />
+            <label asp-for="Email" class="form-label btn-cadastro">E-mail</label>
+            <input asp-for="Email" class="form-control campo-cadastro btn-cadastro" />
             <span asp-validation-for="Email" class="text-danger"></span>
         </div>
 
         <div class="mb-3">
-            <label asp-for="Senha" class="form-label">Senha</label>
-            <input asp-for="Senha" class="form-control" />
+            <label asp-for="Senha" class="form-label btn-cadastro">Senha</label>
+            <input asp-for="Senha" type="password" class="form-control campo-cadastro btn-cadastro" />
             <span asp-validation-for="Senha" class="text-danger"></span>
         </div>
 

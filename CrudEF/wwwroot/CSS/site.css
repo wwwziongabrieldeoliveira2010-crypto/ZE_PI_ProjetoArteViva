@@ -11,7 +11,7 @@
     --cor-principal: #509c45;
     --cor-destaque: #6ab660;
     --cor-fundo: #6caf7a5e;
-    --cor-texto: #000000;
+    --cor-texto: #ffffff;
     --cor-perigo: #d10b0b;
 }
 
@@ -34,6 +34,31 @@ body {
     border-radius: 1rem;
     box-shadow: rgba(0, 0, 0, 0.17) 0px -23px 25px 0px inset, rgba(0, 0, 0, 0.15) 0px -36px 30px 0px inset, rgba(0, 0, 0, 0.1) 0px -79px 40px 0px inset, rgba(0, 0, 0, 0.06) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
     color: #eff8ed
+}
+
+.cadastro-card.evento-card {
+    max-width: 850px;
+}
+
+.evento-card .form-control,
+.evento-card .form-select {
+    background-color: rgba(255, 255, 255, 0.12);
+    color: #eff8ed;
+    outline: none;
+}
+
+.evento-card .form-control:focus,
+.evento-card .form-select:focus {
+    background-color: rgba(255, 255, 255, 0.12);
+    border-color: rgba(255, 255, 255, 0.65);
+    box-shadow: none;
+    outline: none;
+}
+
+.evento-card .form-select option {
+    background-color: #1a632a;
+    color: #eff8ed;
+    outline: none;
 }
 
 .cadastro-card h1 {
@@ -60,9 +85,17 @@ body {
     color: var(--cor-destaque) !important;
 }
 
+.navbar-arteviva .link-autenticacao {
+    border: 1px solid 	rgba(255, 255, 255, 0.75);
+    background-color: rgba(255, 255, 255, 0.12);
+    border-radius: 2rem;
+    color:rgba(255, 255, 255, 0.75); 
+    margin-inline: 0.35rem;
+}
+
 .btn-sair {
-    background-color: transparent;
-    border: 1px solid var(--cor-perigo);
+    background-color: #d10b0b88;
+    border: 1px solid #d10b0b9c;
     color: #fff;
     transition: background-color 0.2s;
 }   
@@ -110,7 +143,7 @@ body {
 }
 
 .login-checkbox-label{
-    color:#000000;
+    color: #eff8ed;
 }
 
 .cadastro-card .campo-cadastro {
@@ -142,4 +175,95 @@ body {
 .cadastro-card select.campo-cadastro option:checked {
     background-color: #6ab660;
     color: #fff;
+}
+.eventos-index-card {
+    background-color: rgba(26, 99, 42, 0.63);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: 2rem;
+    padding: 2rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.evento-excluir-card {
+    max-width: 850px;
+    margin-inline: auto;
+}
+
+.eventos-index-card .form-select {
+    background-color: rgba(255, 255, 255, 0.12);
+    color: #eff8ed;
+}
+
+.eventos-index-card .form-select:focus {
+    background-color: rgba(255, 255, 255, 0.12);
+    border-color: rgba(255, 255, 255, 0.65);
+    box-shadow: none;
+}
+
+.eventos-index-card .form-select option {
+    background-color: #1a632a;
+    color: #0d3a03;
+}
+
+.eventos-index-card .evento-lista-card {
+    background-color: rgba(255, 255, 255, 0.623);
+    border-color: rgb(255, 255, 255);
+    color: #000000;
+    border-radius: 1rem;
+}
+
+.eventos-index-card .evento-lista-card .card-title,
+.eventos-index-card .evento-lista-card .text-muted {
+    color: #000000 !important;
+}
+
+.eventos-index-card .evento-lista-card .card-footer  {
+    background-color:#0888085b;
+    border-radius: 1rem;
+    color: #ffffffe8;
+}
+
+.eventos-index-card .meus-eventos-table {
+    --bs-table-bg: rgba(255, 255, 255, 0.623);
+    --bs-table-color: #269722c4;
+    --bs-table-border-color: rgba(255, 255, 255, 0.5);
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 1rem;
+    margin-bottom: 0;
+}
+
+.eventos-index-card .meus-eventos-table thead th:first-child {
+    border-top-left-radius: 1rem;
+}
+
+.eventos-index-card .meus-eventos-table thead th:last-child {
+    border-top-right-radius: 1rem;
+}
+
+.eventos-index-card .meus-eventos-table tbody tr:last-child td:first-child {
+    border-bottom-left-radius: 1rem;
+}
+
+.eventos-index-card .meus-eventos-table tbody tr:last-child td:last-child {
+    border-bottom-right-radius: 1rem;
+}
+
+.eventos-index-card .evento-lista-card .badge.bg-primary {
+    background-color: rgb(38, 66, 189) !important;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: #eff8ed;
+    border-radius: 2rem;
+    padding:7px;
+}
+
+
+.card-filter{
+    background-color: #1e5bccc9;
+    border-radius: 2rem;
+    border-color: #0b47cae8;
+    color:#eff8edc2;
+}
+.btn-Cadastre{
+    border-radius: 2rem;
 }
